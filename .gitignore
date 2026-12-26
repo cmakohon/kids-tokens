@@ -1,0 +1,9 @@
+# Your family's data lives here. It never goes into git.
+data/
+
+node_modules/
+.DS_Store
+*.log
+
+# Local editor and assistant settings
+.claude/

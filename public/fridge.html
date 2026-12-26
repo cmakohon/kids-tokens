@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
+    <title>Token Jars</title>
+    <meta name="theme-color" content="#FFF4DC" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="Token Jars" />
+    <link rel="manifest" href="/manifest.webmanifest?start=/fridge" />
+    <link rel="icon" href="/icon.svg" />
+    <link rel="apple-touch-icon" href="/icon-180.png" />
+    <link rel="stylesheet" href="/app.css" />
+    <link rel="stylesheet" href="/fridge.css" />
+  </head>
+  <body class="fridge">
+    <div class="f-wrap">
+      <header class="f-head">
+        <h1 id="title">🫙 Token Jars</h1>
+        <div id="clock" class="f-clock"></div>
+      </header>
+      <main id="jars" class="f-jars"></main>
+      <footer class="f-foot">
+        <div id="ticker" class="f-ticker"></div>
+        <a class="f-parents" href="/">Parents</a>
+      </footer>
+    </div>
+    <button id="sound-hint" class="f-sound" hidden>🔈 Tap for sounds</button>
+    <div id="offline" class="f-offline" hidden>
+      <div>
+        <div class="f-offline-emoji">😴</div>
+        <h2>The token jar is having a nap</h2>
+        <p>Looking for it… it will pop back up on its own.</p>
+      </div>
+    </div>
+    <script type="module" src="/fridge.js"></script>
+  </body>
+</html>

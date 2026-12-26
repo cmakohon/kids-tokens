@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" fill="#FFE7B8"/>
+  <!-- lid and neck -->
+  <rect x="166" y="84" width="180" height="46" rx="14" fill="#339AF0"/>
+  <rect x="166" y="112" width="180" height="18" rx="6" fill="#1C7ED6"/>
+  <rect x="184" y="130" width="144" height="22" fill="#FFFFFF" stroke="#8FB8DA" stroke-width="10"/>
+  <!-- glass -->
+  <rect x="116" y="150" width="280" height="290" rx="56" fill="#F4FAFF" stroke="#8FB8DA" stroke-width="12"/>
+  <!-- tokens -->
+  <g stroke="#E0A100" stroke-width="8" fill="#FFD43B">
+    <circle cx="186" cy="386" r="36"/>
+    <circle cx="258" cy="390" r="36"/>
+    <circle cx="328" cy="384" r="36"/>
+    <circle cx="222" cy="328" r="36"/>
+    <circle cx="294" cy="326" r="36"/>
+    <circle cx="258" cy="268" r="36"/>
+  </g>
+  <g fill="#FFF3BF">
+    <circle cx="176" cy="376" r="10"/>
+    <circle cx="248" cy="380" r="10"/>
+    <circle cx="318" cy="374" r="10"/>
+    <circle cx="212" cy="318" r="10"/>
+    <circle cx="284" cy="316" r="10"/>
+    <circle cx="248" cy="258" r="10"/>
+  </g>
+  <!-- shine -->
+  <rect x="146" y="184" width="22" height="120" rx="11" fill="#FFFFFF" opacity="0.9"/>
+</svg>
